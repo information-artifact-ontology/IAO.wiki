@@ -26,7 +26,7 @@ Anybody is welcome to join at any time.
 
 ### Credits
 
-The IAO is a descendant of the [DENRIE branch](http://ashby.csail.mit.edu/presentations/DenrieReport.pdf) of the [OBI Project](http://obi-ontology.org/), edited by [Chris Stoeckert](http://www.cbil.upenn.edu/~stoeckrt/home.html) and other [OBI team members](https://github.com/information-artifact-ontology/IAO/wiki/AdditionalCredits). 
+The IAO is a descendant of the [DENRIE branch](http://ashby.csail.mit.edu/presentations/DenrieReport.pdf) of the [OBI Project](http://obi-ontology.org/), edited by [Chris Stoeckert](http://www.cbil.upenn.edu/~stoeckrt/home.html) and other [IAO team members](https://github.com/information-artifact-ontology/IAO/wiki/AdditionalCredits). 
 
 <!--Currently IAO development is being driven by [Alan Ruttenberg](http://alan.ruttenbergs.net), [Barry Smith](http://ontology.buffalo.edu/smith/), [Werner Ceusters](http://www.org.buffalo.edu/RTU/?page=ceusters_vita), [Melanie Courtot](http://purl.org/net/courtot), [Bjoern Peters](http://www.liai.org/pages/faculty-peters),  [Larry Hunter](http://compbio.ucdenver.edu/hunter/), [Jonathan Rees](http://mumble.net/~jar/), [Mathias Brochhausen](http://www.ifomis.org/wiki/Mathias_Brochhausen), [Ron Rudnicki](http://org.buffalo.edu/rarp/rudnicki_vita.html), and [Randy Dipert](http://dipert.org/). Many [other people](http://code.google.com/p/information-artifact-ontology/wiki/AdditionalCredits) are providing support and feedback to the project.-->
 
