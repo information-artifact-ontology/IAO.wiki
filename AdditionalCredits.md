@@ -5,12 +5,12 @@
 Many people have provided (and keep doing so) invaluable feedback to the project. This page is an attempt to thank them all for their contribution in making IAO the resource it is today (in alphabetical order).
  - Sivaram Arabandi
  - Christian A. Boelling
- - Mathias Brochhausen
+ - [Mathias Brochhausen](http://www.ifomis.org/wiki/Mathias_Brochhausen)
  - Matt Brush
- - Werner Ceusters
+ - [Werner Ceusters](http://www.org.buffalo.edu/RTU/?page=ceusters_vita)
  - Paolo Ciccarese
- - Melanie Courtot
- - Randy Dipert
+ - [Melanie Courtot](http://purl.org/net/courtot)
+ - [Randy Dipert](http://dipert.org/)
  - [Michel Dumontier](http://dumontierlab.com/?page=people)
  - William Duncan
  - Jennifer Fostel
@@ -26,13 +26,13 @@ Many people have provided (and keep doing so) invaluable feedback to the project
  - Darren Natale
  - David Osumi-Sutherland
  - James A. Overton
- - Bjoern Peters
- - Jonathan Rees
+ - [Bjoern Peters](http://www.liai.org/pages/faculty-peters)
+ - [Jonathan Rees](http://mumble.net/~jar/)
  - [Philippe Rocca-Serra](http://www.ebi.ac.uk/Information/Staff/person_maintx.php?s_person_id=422)
- - Ron Rudnicki
- - Alan Ruttenberg
+ - [Ron Rudnicki](http://org.buffalo.edu/rarp/rudnicki_vita.html)
+ - [Alan Ruttenberg](http://alan.ruttenbergs.net)
  - Satya Sahoo
- - Barry Smith
+ - [Barry Smith](http://ontology.buffalo.edu/smith/)
  - Larisa Soldatova
  - Holger Stenzhorn
  - [Chris Stoeckert](http://cbil.upenn.edu/profile-staff_bio/6)
