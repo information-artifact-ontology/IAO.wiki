@@ -1,0 +1,122 @@
+# Availability
+
+ - the latest released version of the ontology metadata file is always available at http://purl.obolibrary.org/obo/iao/ontology-metadata.owl
+ - previously released versions of the ontology metadata file are available using a date based PURL corresponding to their release date, *e.g.*, http://purl.obolibrary.org/obo/iao/2009-11-06/ontology-metadata.owl
+ - the latest development version of the ontology metadata file is always available at http://purl.obolibrary.org/obo/iao/dev/ontology-metadata.owl
+
+# Content
+
+The ontology metadata file contains all the information required to use the IAO style of annotation properties.
+    - **editor preferred term**: The concise, meaningful, and human-friendly name for a class or property preferred by the ontology developers. (US-English)
+          o Cardinality: each class must have a single editor preferred term
+          o Implementation: annotation property specified as a functional property named "preferred term". 
+    - **definition**: The official definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions.
+          o Cardinality: each class must have a single definition
+          o Implementation: annotation property specified as a functional property named "definition". 
+    - **definition editor**: Name of editor entering the definition in the file. The definition editor is a point of contact for information regarding the term. The definition editor may be, but is not always, the author of the definition, which may have been worked upon by several people.
+          o Cardinality: each class can have many definition editors 
+    - **definition source**: formal citation, e.g. identifier in external database to indicate / attribute source(s) for the definition. Free text indicate / attribute source(s) for the definition. EXAMPLE: Author Name, URI, MeSH Term C04, PUBMED ID, Wiki uri on 31.01.2007
+          o Cardinality: each class can have one or more definition sources
+          o Implementation: annotation property named "definition source". See guidelines for providing sources for term definitions. 
+    - **curation status specification**:
+          o Each class has a single curation status
+          o The curation status of a class or property. The allowed values must come from this enumerated list of predefined terms: 
+ 1. placeholder: This isn't a class that the ontology will keep - it's a placeholder for edits that are underway. The class name should start with an underscore
+ 1. uncurated: Nothing done yet beyond assigning a unique class ID and proposing a preferred term
+ 1. metadata incomplete: Class is being worked on; however, the metadata (including definition) are not complete or sufficiently clear to the editors.
+ 1. metadata complete: Class has all its metadata, but is either not guaranteed to be in its final location in the asserted IS_A hierarchy or refers to another class that is not complete.
+ 1. pending final vetting: All definitions, placement in the asserted IS_A hierarchy and required minimal metadata are complete. The class is awaiting a final review by someone other than the definition editor.
+ 1. ready for release: Class has undergone final review, is ready for use, and will be included in the next release. Any class lacking "ready_for_release" should be considered likely to change place in hierarchy, have its definition refined, or be obsoleted in the next release.  Those classes deemed "ready_for_release" will also derived from a chain of ancestor classes that are also "ready_for_release."
+
+          o Cardinality: 1..1
+          o Implementation: enumerated value 
+
+    - **example of usage**: A phrase describing how a class name should be used. May also include other kinds of examples that facilitate immediate understanding of a class semantics, such as widely known prototypical subclasses or instances of the class. Although essential for high level terms, examples for low level terms (e.g., Affymetrix HU133 array) are not
+          o Cardinality: each class can have none, one, or more examples of usage
+          o Implementation: annotation property named "example of usage". 
+    - **alternative term**: An alternative name for a class or property which means the same thing as the preferred name (semantically equivalent)
+          o Cardinality: Each class can have many alternative terms
+          o Implementation: annotation property 
+    - **editor note**: A note containing points under consideration for further term development that may be included in released versions of the ontology. It should contain nothing embarrassing and something potentially useful for end users to understand the ontology. Editor notes should include the date of edit (YYYY/MM/DD) and the author.
+          o Cardinality: Each class can have one, or many editor notes
+          o Implementation: annotation property 
+    - **curator note**: An administrative note intended for the curator of the ontology. It will not be included in the released versions of the ontology, so it should contain nothing necessary for end users to understand the ontology. Curator notes should include the date of edit (YYYY/MM/DD) and the author.
+          o Cardinality: Each class can have one, or many curator notes
+          o Implementation: annotation property 
+
+    - **obsolescence reason specification**:
+          o Each deprecated class has a single obsolescence reason
+          o The obsolescence reason of a class or property. The allowed values must come from this enumerated list of predefined terms: 
+ 1. failed exploratory term: The term was used used in an attempt to structure part of the ontology but in retrospect failed to do a good job
+ 1. terms merged: An editor note should explain what were the merged terms and the reason for the merge.
+ 1. term split: This is to be used when a term has been split in two or more new terms. An editor note should indicate the reason for the split and indicate the URIs of the new terms created.
+ 1. placeholder removed: This is to be used when the original term has been replaced by a term imported from an other ontology. An editor note should indicate what is the URI of the new term to use.
+ 1. term imported: This is to be used when the original term has been replaced by a term imported from an other ontology. An editor note should indicate what is the URI of the new term to use.
+
+
+
+    - **OBO foundry unique label**: An alternative name for a class or property which is unique across the OBO Foundry.
+          o Implementation: The intended usage of that property is as follow: OBO foundry unique labels are automatically generated based on regular expressions provided by each ontology, so that SO could specify unique label = 'sequence ' + label, etc. , MA could specify 'mouse + label' etc. Upon importing terms, ontology developers can choose to use the 'OBO foundry unique label' for an imported term or not. The same applies to tools.
+
+
+
+# Discussion
+
+See 
+
+http://code.google.com/p/information-artifact-ontology/issues/detail?id=38 (closed)
+
+obo2owl conversion:
+
+http://code.google.com/p/information-artifact-ontology/issues/detail?id=90
+
+http://code.google.com/p/information-artifact-ontology/issues/detail?id=91
+
+http://code.google.com/p/information-artifact-ontology/issues/detail?id=92
+
+http://code.google.com/p/information-artifact-ontology/issues/detail?id=93
+
+http://code.google.com/p/information-artifact-ontology/issues/detail?id=94
+
+http://code.google.com/p/information-artifact-ontology/issues/detail?id=95
+
+http://code.google.com/p/information-artifact-ontology/issues/detail?id=96
+
+http://code.google.com/p/information-artifact-ontology/issues/detail?id=97
+
+http://code.google.com/p/information-artifact-ontology/issues/detail?id=98
+
+http://code.google.com/p/information-artifact-ontology/issues/detail?id=99
+
+http://code.google.com/p/information-artifact-ontology/issues/detail?id=100
+
+# Activate label display in Protege 3
+
+Most of the time, you will want to display the labels of the annotation properties within the Protege 3 editor, i.e. display "definition" instead of for example IAO_0000115.
+
+If this is the case, you need to follow the following steps:
+ 1. add the declaration of the protege defaultLanguage in your ontology
+ 1. add the declaration of the corresponding annotation property
+
+Your file should be similar to:
+```
+[...]
+  <owl:Ontology rdf:about="">
+    <owl:imports rdf:resource="http://purl.obolibrary.org/obo/iao.owl"/>
+    <protege:defaultLanguage rdf:datatype="http://www.w3.org/2001/XMLSchema#string"
+    >en</protege:defaultLanguage>
+  </owl:Ontology>
+  <owl:AnnotationProperty rdf:about="http://protege.stanford.edu/plugins/owl/protege#defaultLanguage"/>
+</rdf:RDF>
+```
+
+You then need to follow the traditional steps to activate the label display within Protege:
+ 1. In Protege, in the menu OWL, choose preferences. This will open a new window.
+ 1. In this window, choose the Visibility tab. The section at the top left corner of that tab is called Metaclasses. Check the box "All" in this section, which should automatically check all the other boxes of the section for you. Do the same for the section RDF Properties and Annotation Properties.
+ 1. You can now close that window.
+ 1. In the Protege main window, you should see 5 tabs: Metadata (protege opens by default on that window), OWL Classes, Properties, Individuals and Forms. Choose the Forms tab.
+ 1. In the Forms tab, the left part is the Form browser. Select owl:Thing in the Form Browser.
+ 1. The right part of the tab, the Form editor, has a display slot at the top. In this display slot, scroll to select rdfs:label instead of :NAME
+ 1. Expand the sub tree rdfs:class by clicking the small grey triangle in front of it. Select owl:Class. As in 6., change the display slot to rdfs:label instead of :NAME
+ 1. In the form browser (left part of the window), select rdf:Property, and as in 6., change the display slot to rdfs:label instead of :NAME
+ 1. You can now choose the OWL Classes tab, and you should have the labels displayed instead of the numerical identifiers.

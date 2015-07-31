@@ -1,0 +1,16 @@
+# Details
+
+Convened by: Melanie, Alan
+Where: Skype
+
+# Agenda
+
+ - discussion textual entity: http://code.google.com/p/information-artifact-ontology/issues/detail?id=42
+ - report: http://code.google.com/p/information-artifact-ontology/issues/detail?id=33
+ - documenting http://code.google.com/p/information-artifact-ontology/issues/detail?id=22
+ - relations: http://code.google.com/p/information-artifact-ontology/issues/detail?id=20
+ - others as desired
+
+## Minutes
+
+[raw transcript](http://information-artifact-ontology.googlecode.com/svn/trunk/docs/meeting-transcripts/iao-tc-2009-09-01-raw.html)

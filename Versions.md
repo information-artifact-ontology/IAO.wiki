@@ -1,0 +1,62 @@
+*Describing snapshots for which date PURLs have been allocated*
+
+# Policy
+
+We use the subversion repository to host files. Releases are named by date released YYYY-MM-DD and have tags of that form in the releases directory (some currently in tags, FIXME). Purls of the form `http://purl.obolibrary.org/obo/iao/YYYY-MM-DD/____.owl` are used to point to these tagged versions and imports statements in the file in the release use these as well. The latest dated version is also pointed to by the ontology URI: http://purl.obolibrary.org/obo/iao.owl. There are also PURLs for the live latest versions in the repository, see  development version, below.
+
+One of the components of IAO, ontology-metadata.owl, can be used standalone, is used in several projects as such, and is intended to be the basis for the next version of the OWL translation of the OBO ontologies.
+
+# IAO Ontology URI
+
+ - http://purl.obolibrary.org/obo/iao.owl
+ - experimental OBO format version (without axioms) http://purl.obolibrary.org/obo/iao.obo
+
+Always points to latest dated version.
+
+A version without the obsolete classes is at
+
+ - http://purl.obolibrary.org/obo/iao/iao-main.owl
+
+# Ontology Metadata URI
+
+ - http://purl.obolibrary.org/obo/iao/ontology-metadata.owl
+
+Always points to latest dated version.
+
+# Allocated PURLs
+
+ - http://purl.obolibrary.org/obo/iao/2008-11-24/iao.owl
+ - http://purl.obolibrary.org/obo/iao/2008-11-24/ontology-metadata.owl
+ - http://purl.obolibrary.org/obo/iao/2009-01-23/iao.owl
+ - http://purl.obolibrary.org/obo/iao/2009-01-23/ontology-metadata.owl
+ - http://purl.obolibrary.org/obo/iao/2009-03-17/iao.owl
+ - http://purl.obolibrary.org/obo/iao/2009-03-17/ontology-metadata.owl
+ - http://purl.obolibrary.org/obo/iao/2009-07-15/iao.owl
+ - http://purl.obolibrary.org/obo/iao/2009-07-15/ontology-metadata.owl
+ - http://purl.obolibrary.org/obo/iao/2009-07-15/obsolete.owl
+ - http://purl.obolibrary.org/obo/iao/2009-11-02/iao.owl
+ - http://purl.obolibrary.org/obo/iao/2009-11-02/ontology-metadata.owl
+ - http://purl.obolibrary.org/obo/iao/2009-11-02/iao-main.owl
+ - http://purl.obolibrary.org/obo/iao/2009-11-02/obsolete.owl
+ - http://purl.obolibrary.org/obo/iao/2009-11-06/iao.owl
+ - http://purl.obolibrary.org/obo/iao/2009-11-06/ontology-metadata.owl
+ - http://purl.obolibrary.org/obo/iao/2009-11-06/iao-main.owl
+ - http://purl.obolibrary.org/obo/iao/2009-11-06/obsolete.owl
+ - http://purl.obolibrary.org/obo/iao/2009-11-06/iao.obo
+
+# Development version PURLs
+
+ - http://purl.obolibrary.org/obo/iao/dev/iao.owl
+ - http://purl.obolibrary.org/obo/iao/dev/ontology-metadata.owl
+ - http://purl.obolibrary.org/obo/iao/dev/iao-main.owl
+ - http://purl.obolibrary.org/obo/iao/dev/obsolete.owl
+
+# OWL 1 usage
+
+Use the PURL for the version you want. Ignore any complaints from tools that the ontology URI doesn't match the physical URI
+
+# OWL 2 usage
+
+Use http://purl.obolibrary.org/obo/iao.owl as the ontologyIRI and the PURL for the version you want as the versionIRI.
+
+See http://www.w3.org/2007/OWL/wiki/Syntax#Ontology_IRI_and_Version_IRI

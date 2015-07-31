@@ -1,0 +1,95 @@
+# Meeting notes July 14th 2009
+
+# IAO Meeting notes of July 14th 2009
+
+## Details
+
+ - Convened by: Melanie, Alan
+ - Notes by: Melanie, Alan
+ - Where: Skype
+ - Attendees:  Melanie, Alan, Bjoern, James, Barry
+ - Regrets: Chris, Oliver
+ - [Raw transcript](http://information-artifact-ontology.googlecode.com/svn/trunk/docs/meeting-transcripts/iao-tc-2007-07-14-raw.html)
+
+## Review Action items
+
+ - James will check how to link data and their visualization - example: clustered data visualization (process) has_specified_input only clustered data and has_specified_output some dot plot or..... (list) - **In progress**
+ - Chris to identify if there is anything in IAO holding up DENRIE, and submit issues if any under tracker.
+ - Melanie to make describes and represents obsolete (at least until they have definitions) - **DONE**
+ - Larisa to send her use cases for "represents" - **DONE** - [Represents use case](http://code.google.com/p/information-artifact-ontology/wiki/RepresentsUseCase)
+ - Alan to work on the definition of denotes and specifically denotes (cf http://code.google.com/p/information-artifact-ontology/issues/detail?id=25) - **DONE**
+ - Bjoern to review relations and submit issues if any under the tracker - **DONE**
+ - Alan to review and propose sorting of IAO/OBI terms as he edits IAO in next 2 weeks.
+ - All: submit issues under tracker, add comments to existing issues
+
+## Minutes
+
+**Discussion on generically_denotes and specifically_denotes**
+
+Background material:
+ - specifically denotes: http://code.google.com/p/information-artifact-ontology/wiki/specifically_denotes
+ - generically denotes: http://code.google.com/p/information-artifact-ontology/wiki/generically_denotes
+ - specific and generic dependence: http://code.google.com/p/information-artifact-ontology/wiki/Specific_and_generic_dependence
+ - Issue 25 under IAO tracker: http://code.google.com/p/information-artifact-ontology/issues/detail?id=25
+
+AI: Alan: make it clear that denotes has domain information content entity (related to http://code.google.com/p/information-artifact-ontology/issues/detail?id=28, domain of is_about)
+
+specifically denote is primitive, generically denote built on that.
+ 1. configuration: see critical view at http://code.google.com/p/information-artifact-ontology/wiki/specifically_denotes
+ 1. past tense (denoting in the absense of the entity)
+ 1. specific versus generic
+
+[examples here - MC missed them - AR to update](some)
+
+Information carriers are concretization of information content entities 
+is_about relates information entities to thing
+
+specifically_denotes domain is information carrier and not information entities -> issue (detailed at http://code.google.com/p/information-artifact-ontology/issues/detail?id=28)
+
+Example:
+The word Julius Cesar written on piece of paper is concretization of information entiity "Cesar"
+-> what is the use for specifically denotes?
+There is an instance of quality of my piece of paper which is concretization of information entity Julius Cesar which denotes Julius Cesar the man
+
+
+Decision: keep only denotes, with domain information content entity
+
+(
+Other example offline, that MC found useful when discussing those relations:
+- each boston sign specifically denotes
+- the word boston generically denotes by virtue of the signs
+=> boston generically denotes the city boston (an information entity) because there are several signs, each of those specifically denoting boston (a specific writing of the word)
+)
+
+AI: Alan: have a single denotes relationship (deprecate specifically- and generically denotes), from information content entity to thing.
+
+Note: to understand denoting read Frege
+link to http://en.wikipedia.org/wiki/Fountain_(Duchamp) [not sure why? AR to update](MC-)
+
+Information content entities are associated with words in language but can be associated to more, eg diagrams, arm signs...
+-> those are different concretizations of the same information content entity
+
+## IAO tutorial prep
+
+10 questions people will want to know about IAO
+
+## Exploring Larisa's "represents" relation cases
+
+ 1. You have the same data in more than one "format", e.g. XML, or Tab delimited.
+ 1. To relate two report graphs generated from the same data (visualization)
+ 1. hypothesis. First english is presented, second logical is presented.
+
+Current solution is to use is_about, but we may need a more specific relation. For example, relation between information content entity and material document is that the *material document* **bears** a specifically dependent continuant that is the **concretization of** the  *information content entity*.
+
+See details at [Represents use case](http://code.google.com/p/information-artifact-ontology/wiki/RepresentsUseCase)
+
+## Action items
+
+Due 
+
+ - All: check on James' visualization example in the OBI OWL file
+ - Chris to identify if there is anything in IAO holding up DENRIE, and submit issues if any under tracker.
+ - All: review Larisa's [Represents use case](http://code.google.com/p/information-artifact-ontology/wiki/RepresentsUseCase)
+ - Alan to review and propose sorting of IAO/OBI terms as he edits IAO in next 2 weeks.
+ - All: submit issues under tracker, add comments to existing issues
+ - Alan: have a single denotes relationship (deprecate specifically- and generically denotes), from information content entity to thing + make it clear that denotes has domain information content entity
