@@ -1,4 +1,4 @@
-# A document aiming at explaining how directive information entity and its subclasses relate to plan and planned processes.
+A document aiming at explaining how directive information entity and its subclasses relate to plan and planned processes.
 
 # Introduction
 
