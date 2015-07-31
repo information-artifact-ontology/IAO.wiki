@@ -1,5 +1,3 @@
-# Additional credits
-
 # IAO contributors
 
 Many people have provided (and keep doing so) invaluable feedback to the project. This page is an attempt to thank them all for their contribution in making IAO the resource it is today (in alphabetical order).
