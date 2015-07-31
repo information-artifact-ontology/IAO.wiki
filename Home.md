@@ -1,3 +1,5 @@
+## Information Artifact Ontology
+
 The Information Artifact Ontology (IAO) is a new ontology of information entities, originally driven by work by the [OBI](http://obi-ontology.org/) digital entity and realizable information entity branch.
 
 The IAO mailing-list is available at http://groups.google.com/group/information-ontology
