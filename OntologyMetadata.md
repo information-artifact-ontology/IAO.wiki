@@ -7,88 +7,81 @@
 # Content
 
 The ontology metadata file contains all the information required to use the IAO style of annotation properties.
-    - **editor preferred term**: The concise, meaningful, and human-friendly name for a class or property preferred by the ontology developers. (US-English)
-          o Cardinality: each class must have a single editor preferred term
-          o Implementation: annotation property specified as a functional property named "preferred term". 
-    - **definition**: The official definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions.
-          o Cardinality: each class must have a single definition
-          o Implementation: annotation property specified as a functional property named "definition". 
-    - **definition editor**: Name of editor entering the definition in the file. The definition editor is a point of contact for information regarding the term. The definition editor may be, but is not always, the author of the definition, which may have been worked upon by several people.
-          o Cardinality: each class can have many definition editors 
-    - **definition source**: formal citation, e.g. identifier in external database to indicate / attribute source(s) for the definition. Free text indicate / attribute source(s) for the definition. EXAMPLE: Author Name, URI, MeSH Term C04, PUBMED ID, Wiki uri on 31.01.2007
-          o Cardinality: each class can have one or more definition sources
-          o Implementation: annotation property named "definition source". See guidelines for providing sources for term definitions. 
-    - **curation status specification**:
-          o Each class has a single curation status
-          o The curation status of a class or property. The allowed values must come from this enumerated list of predefined terms: 
- 1. placeholder: This isn't a class that the ontology will keep - it's a placeholder for edits that are underway. The class name should start with an underscore
- 1. uncurated: Nothing done yet beyond assigning a unique class ID and proposing a preferred term
- 1. metadata incomplete: Class is being worked on; however, the metadata (including definition) are not complete or sufficiently clear to the editors.
- 1. metadata complete: Class has all its metadata, but is either not guaranteed to be in its final location in the asserted IS_A hierarchy or refers to another class that is not complete.
- 1. pending final vetting: All definitions, placement in the asserted IS_A hierarchy and required minimal metadata are complete. The class is awaiting a final review by someone other than the definition editor.
- 1. ready for release: Class has undergone final review, is ready for use, and will be included in the next release. Any class lacking "ready_for_release" should be considered likely to change place in hierarchy, have its definition refined, or be obsoleted in the next release.  Those classes deemed "ready_for_release" will also derived from a chain of ancestor classes that are also "ready_for_release."
+* **editor preferred term**: The concise, meaningful, and human-friendly name for a class or property preferred by the ontology developers. (US-English)
+  1. Cardinality: each class must have a single editor preferred term
+  1. Implementation: annotation property specified as a functional property named "preferred term". 
+* **definition**: The official definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions.
+  1. Cardinality: each class must have a single definition
+* **definition editor**: Name of editor entering the definition in the file. The definition editor is a point of contact for information regarding the term. The definition editor may be, but is not always, the author of the definition, which may have been worked upon by several people.
+  1. Cardinality: each class can have many definition editors 
+* **definition source**: formal citation, e.g. identifier in external database to indicate / attribute source(s) for the definition. Free text indicate / attribute source(s) for the definition. EXAMPLE: Author Name, URI, MeSH Term C04, PUBMED ID, Wiki uri on 31.01.2007
+  1. Cardinality: each class can have one or more definition sources
+  1. Implementation: annotation property named "definition source". See guidelines for providing sources for term definitions. 
+* **curation status specification**:
+  1. Each class has a single curation status
+  1. The curation status of a class or property. The allowed values must come from this enumerated list of predefined terms: 
+     1. placeholder: This isn't a class that the ontology will keep - it's a placeholder for edits that are underway. The class name should start with an underscore
+     1. uncurated: Nothing done yet beyond assigning a unique class ID and proposing a preferred term
+     1. metadata incomplete: Class is being worked on; however, the metadata (including definition) are not complete or sufficiently clear to the editors.
+     1. metadata complete: Class has all its metadata, but is either not guaranteed to be in its final location in the asserted IS_A hierarchy or refers to another class that is not complete.
+     1. pending final vetting: All definitions, placement in the asserted IS_A hierarchy and required minimal metadata are complete. The class is awaiting a final review by someone other than the definition editor.
+     1. ready for release: Class has undergone final review, is ready for use, and will be included in the next release. Any class lacking "ready_for_release" should be considered likely to change place in hierarchy, have its definition refined, or be obsoleted in the next release.  Those classes deemed "ready_for_release" will also derived from a chain of ancestor classes that are also "ready_for_release."
+  1. Cardinality: 1..1
+  1. Implementation: enumerated value 
 
-          o Cardinality: 1..1
-          o Implementation: enumerated value 
-
-    - **example of usage**: A phrase describing how a class name should be used. May also include other kinds of examples that facilitate immediate understanding of a class semantics, such as widely known prototypical subclasses or instances of the class. Although essential for high level terms, examples for low level terms (e.g., Affymetrix HU133 array) are not
-          o Cardinality: each class can have none, one, or more examples of usage
-          o Implementation: annotation property named "example of usage". 
-    - **alternative term**: An alternative name for a class or property which means the same thing as the preferred name (semantically equivalent)
-          o Cardinality: Each class can have many alternative terms
-          o Implementation: annotation property 
-    - **editor note**: A note containing points under consideration for further term development that may be included in released versions of the ontology. It should contain nothing embarrassing and something potentially useful for end users to understand the ontology. Editor notes should include the date of edit (YYYY/MM/DD) and the author.
-          o Cardinality: Each class can have one, or many editor notes
-          o Implementation: annotation property 
-    - **curator note**: An administrative note intended for the curator of the ontology. It will not be included in the released versions of the ontology, so it should contain nothing necessary for end users to understand the ontology. Curator notes should include the date of edit (YYYY/MM/DD) and the author.
-          o Cardinality: Each class can have one, or many curator notes
-          o Implementation: annotation property 
-
-    - **obsolescence reason specification**:
-          o Each deprecated class has a single obsolescence reason
-          o The obsolescence reason of a class or property. The allowed values must come from this enumerated list of predefined terms: 
- 1. failed exploratory term: The term was used used in an attempt to structure part of the ontology but in retrospect failed to do a good job
- 1. terms merged: An editor note should explain what were the merged terms and the reason for the merge.
- 1. term split: This is to be used when a term has been split in two or more new terms. An editor note should indicate the reason for the split and indicate the URIs of the new terms created.
- 1. placeholder removed: This is to be used when the original term has been replaced by a term imported from an other ontology. An editor note should indicate what is the URI of the new term to use.
- 1. term imported: This is to be used when the original term has been replaced by a term imported from an other ontology. An editor note should indicate what is the URI of the new term to use.
-
-
-
-    - **OBO foundry unique label**: An alternative name for a class or property which is unique across the OBO Foundry.
-          o Implementation: The intended usage of that property is as follow: OBO foundry unique labels are automatically generated based on regular expressions provided by each ontology, so that SO could specify unique label = 'sequence ' + label, etc. , MA could specify 'mouse + label' etc. Upon importing terms, ontology developers can choose to use the 'OBO foundry unique label' for an imported term or not. The same applies to tools.
-
-
+* **example of usage**: A phrase describing how a class name should be used. May also include other kinds of examples that facilitate immediate understanding of a class semantics, such as widely known prototypical subclasses or instances of the class. Although essential for high level terms, examples for low level terms (e.g., Affymetrix HU133 array) are not
+  1. Cardinality: each class can have none, one, or more examples of usage
+* **alternative term**: An alternative name for a class or property which means the same thing as the preferred name (semantically equivalent)
+  1. Cardinality: Each class can have many alternative terms
+  1. Implementation: annotation property 
+* **editor note**: A note containing points under consideration for further term development that may be included in released versions of the ontology. It should contain nothing embarrassing and something potentially useful for end users to understand the ontology. Editor notes should include the date of edit (YYYY/MM/DD) and the author.
+  1. Cardinality: Each class can have one, or many editor notes
+  1. Implementation: annotation property 
+* **curator note**: An administrative note intended for the curator of the ontology. It will not be included in the released versions of the ontology, so it should contain nothing necessary for end users to understand the ontology. Curator notes should include the date of edit (YYYY/MM/DD) and the author.
+  1. Cardinality: Each class can have one, or many curator notes
+  1. Implementation: annotation property 
+* **obsolescence reason specification**:
+  1. Each deprecated class has a single obsolescence reason
+  1. The obsolescence reason of a class or property. The allowed values must come from this enumerated list of predefined terms: 
+  1. failed exploratory term: The term was used used in an attempt to structure part of the ontology but in retrospect failed to do a good job
+  1. terms merged: An editor note should explain what were the merged terms and the reason for the merge.
+  1. term split: This is to be used when a term has been split in two or more new terms. An editor note should indicate the reason for the split and indicate the URIs of the new terms created.
+  1. placeholder removed: This is to be used when the original term has been replaced by a term imported from an other ontology. An editor note should indicate what is the URI of the new term to use.
+  1. term imported: This is to be used when the original term has been replaced by a term imported from an other ontology. An editor note should indicate what is the URI of the new term to use.
+* **OBO foundry unique label**: An alternative name for a class or property which is unique across the OBO Foundry.
+  1. Implementation: The intended usage of that property is as follow: OBO foundry unique labels are automatically generated based on regular expressions provided by each ontology, so that SO could specify unique label = 'sequence ' + label, etc. , MA could specify 'mouse + label' etc. Upon importing terms, ontology developers can choose to use the 'OBO foundry unique label' for an imported term or not. The same applies to tools.
 
 # Discussion
 
 See 
 
-http://code.google.com/p/information-artifact-ontology/issues/detail?id=38 (closed)
+https://github.com/information-artifact-ontology/IAO/issues/38 (closed)
 
 obo2owl conversion:
 
-http://code.google.com/p/information-artifact-ontology/issues/detail?id=90
+https://github.com/information-artifact-ontology/IAO/issues/90
 
-http://code.google.com/p/information-artifact-ontology/issues/detail?id=91
+https://github.com/information-artifact-ontology/IAO/issues/91
 
-http://code.google.com/p/information-artifact-ontology/issues/detail?id=92
+https://github.com/information-artifact-ontology/IAO/issues/92
 
-http://code.google.com/p/information-artifact-ontology/issues/detail?id=93
+https://github.com/information-artifact-ontology/IAO/issues/93
 
-http://code.google.com/p/information-artifact-ontology/issues/detail?id=94
+https://github.com/information-artifact-ontology/IAO/issues/94
 
-http://code.google.com/p/information-artifact-ontology/issues/detail?id=95
+https://github.com/information-artifact-ontology/IAO/issues/95
 
-http://code.google.com/p/information-artifact-ontology/issues/detail?id=96
+https://github.com/information-artifact-ontology/IAO/issues/96
 
-http://code.google.com/p/information-artifact-ontology/issues/detail?id=97
+https://github.com/information-artifact-ontology/IAO/issues/97
 
-http://code.google.com/p/information-artifact-ontology/issues/detail?id=98
+https://github.com/information-artifact-ontology/IAO/issues/98
 
-http://code.google.com/p/information-artifact-ontology/issues/detail?id=99
+https://github.com/information-artifact-ontology/IAO/issues/99
 
-http://code.google.com/p/information-artifact-ontology/issues/detail?id=100
+https://github.com/information-artifact-ontology/IAO/issues/100
+
+https://github.com/information-artifact-ontology/IAO/issues/103
 
 # Activate label display in Protege 3
 
