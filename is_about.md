@@ -2,7 +2,7 @@
 
 # Introduction
 
-The is_about relation, sometimes referred to as the 'relation of aboutness' has generated a lot of controversy. This page will serve, over time, to collect the discussions about the relation, it's (il)legitimacy, attempts at definition that would rescue it from being a primitive.
+The is_about relation, sometimes referred to as the 'relation of aboutness' has generated a lot of controversy. This page will serve, over time, to collect the discussions about the relation, it's (il)legitimacy, and attempts at definition that would rescue it from being a primitive.
 
 
 # Details
